@@ -95,5 +95,5 @@ En Swagger probá con `2`, `1`, `3` (lista vacía), `99` (404) y `0` (400).
    (`EnsureCreated`), con dos productos de ejemplo.
 
 **Importante:** `EnsureCreated()` no modifica una base que ya
-existe. Si cambiás el modelo, borrá la base (o cambiá su nombre en la cadena de
+existe. Si se cambia el modelo, borrar la base (o cambiar su nombre en la cadena de
 conexión) para que se vuelva a crear.
